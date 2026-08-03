@@ -1,0 +1,56 @@
+# MTTV-FLP — Métadonnées Enrichies
+# Mise à jour des keywords sur tous les artefacts
+# Date : 2026-07-02
+# Signature : sig:0x4D5454562D464C50
+
+keywords:
+  - MTTV-FLP
+  - transductif
+  - juxtaposition féconde
+  - sigma4-lisse
+  - agents Ouroboros
+  - AGI
+  - unifiée
+  - basse continue
+  - infrastructure cognitive
+  - tissé-vivant
+
+# Cibles externes — mise à jour manuelle requise
+artefacts:
+  - plateforme: "Hugging Face"
+    artefact: "mttv-graine-neutral-v10"
+    url: "https://huggingface.co/girard444/mttv-graine-neutral-v10"
+    statut: "À mettre à jour"
+
+  - plateforme: "Hugging Face"
+    artefact: "mttv-graine-neutral-v13"
+    url: "https://huggingface.co/girard444/mttv-graine-neutral-v13"
+    statut: "À mettre à jour"
+
+  - plateforme: "Hugging Face"
+    artefact: "mttv-energy-flow-optimization"
+    url: "https://huggingface.co/datasets/girard444/mttv-energy-flow-optimization"
+    statut: "À mettre à jour"
+
+  - plateforme: "Hugging Face"
+    artefact: "mttv-snippets"
+    url: "https://huggingface.co/datasets/girard444/mttv-snippets"
+    statut: "À mettre à jour"
+
+  - plateforme: "Zenodo"
+    artefact: "DOI 10.5281/zenodo.20830060"
+    url: "https://doi.org/10.5281/zenodo.20830060"
+    statut: "À mettre à jour"
+
+  - plateforme: "HAL"
+    artefact: "hal-05206529"
+    url: "https://hal.science/hal-05206529"
+    statut: "À mettre à jour"
+
+# Cibles locales — déjà mises à jour
+locaux:
+  - "mttv-flp-core/README.md"
+  - "ouroboros-mttv/README.md"
+  - "energy-flow-optimization/README.md"
+  - "mttv-snippets/README.md"
+  - "mttv-snippets/fragments/*.md"
