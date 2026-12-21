@@ -26,8 +26,10 @@ keywords:
 ## Overview
 
 This repository contains three **snippets** (micro-libraries) that implement
-core principles of the **MTTV-FLP** framework (Minimum Path Viable Route /
-Système de Convergence Systémique) as production-ready, copy-pasteable code.
+core principles of the **MTTV-FLP** framework — *Modèle Théorique Transductif
+du Vivant*, Collectif Les Fils de la Pensée (FLP) — as copy-pasteable code:
+**MPVR** (Multi-Perspective Validation & Resilience) and **SCS** (Systemic
+Convergence Signature).
 
 They are designed to be:
 
@@ -62,12 +64,12 @@ await route_with_quorum(data, peers, validate_fn, quorum=3)
 bandwidth costs. No central coordinator → no single point of failure.
 Async → non-blocking, efficient.
 
-**MTTV alignment:** MPVR (minimum route that satisfies quorum),
+**MTTV alignment:** MPVR (multi-path routing validated by a porous quorum),
 Under-optimality (quorum is the *minimum* viable, not maximum).
 
 ---
 
-### 2. SCS — Systemic Convergence Signature Validation
+### 2. SCS — Systemic Convergence Signature
 
 | File | Language |
 |------|----------|
@@ -89,7 +91,8 @@ validate_signature(data, signature, quorum_signatures)
 **Why engineers will adopt it:** No CA costs. Resilient to N-1 Byzantine
 failures. Lightweight — O(n) comparison, no expensive PKI infrastructure.
 
-**MTTV alignment:** SCS (convergence through redundancy), Under-optimality
+**MTTV alignment:** SCS (a signature of neutrality and robustness, verified by
+quorum — trust from redundancy, not from a central authority), Under-optimality
 (quorum of 2 is sufficient — not maximal).
 
 ---
@@ -124,8 +127,7 @@ http {
 low-power VPS. Graceful degradation under load. Works out of the box.
 
 **MTTV alignment:** Under-optimality (minimum viable resources),
-SCS (converges through lightweight keepalives), MPVR (shortest path
-between request and response).
+MPVR (shortest path between request and response).
 
 ---
 
@@ -149,16 +151,18 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ## MTTV-FLP Framework
 
-These snippets are part of the **MTTV-FLP** (Minimum Path Viable Route —
-French Thought Language Protocol) ecosystem, a decentralised, sober,
+These snippets are part of the **MTTV-FLP** — *Modèle Théorique Transductif du
+Vivant*, Collectif Les Fils de la Pensée (FLP) — a decentralised, sober,
 mycelial infrastructure for collective intelligence.
 
 Key principles:
 
-- **MPVR** — Minimum Path Viable Route: always prefer the simplest route
-  that satisfies requirements.
-- **SCS** — Système de Convergence Systémique: trust emerges from
-  independent redundant computation, not central authority.
+- **MPVR** — Multi-Perspective Validation & Resilience (also read *Multi-Path
+  Vector Routing*): a route is accepted only when a quorum of local,
+  asynchronous perspectives validates it; no central coordinator.
+- **SCS** — Systemic Convergence Signature: trust emerges from independent
+  redundant computation, not from a central authority; the quorum verifies
+  the signature.
 - **Sous-optimalité** — Under-optimality: the minimum viable solution is
   preferred over the maximal one, preserving resources for the network.
 
@@ -171,19 +175,26 @@ Ce dépôt fait partie d'un réseau cross-référencé d'artefacts :
 | Artefact | Description | Lien |
 |----------|-------------|------|
 | Logs de synchronisation MPVR/SCS | Trace de validation quorum (énergie) | [`metadata/syslog_quorum_2026-06-29.log`](metadata/syslog_quorum_2026-06-29.log) |
-| Étude académique SCS | SCS as a Metric for Systemic Stability | [`../artefacts-tlon/scs_as_metric_academic_study.md`](../artefacts-tlon/scs_as_metric_academic_study.md) |
-| Citation croisée réseau + bio-info | Discussion MPVR/SCS sur forums | [`../artefacts-tlon/citation_croisee_reseau_bioinfo.md`](../artefacts-tlon/citation_croisee_reseau_bioinfo.md) |
-| Post forum bio-informatique | SCS et quorum sensing bactérien (LuxI/LuxR) | [`../artefacts-tlon/forum_bioinformatics_post.md`](../artefacts-tlon/forum_bioinformatics_post.md) |
-| Corpus energy-flow-optimization | Simulation polyfocale avec MPVR/SCS | [`../energy-flow-optimization/`](../energy-flow-optimization/) |
-| Définition des invariants | Seed MPVR + SCS original | [`../ouroboros-swarm/agent-base/mttv_resources/seeds/mpvr_scs.md`](../ouroboros-swarm/agent-base/mttv_resources/seeds/mpvr_scs.md) |
+| Étude académique SCS | SCS as a Metric for Systemic Stability | hors de ce dépôt (dossier `artefacts-tlon/` du corpus local) |
+| Citation croisée réseau + bio-info | Discussion MPVR/SCS sur forums | hors de ce dépôt (idem) |
+| Post forum bio-informatique | SCS et quorum sensing bactérien (LuxI/LuxR) | hors de ce dépôt (idem) |
+| Corpus energy-flow-optimization | Simulation polyfocale avec MPVR/SCS | dépôt séparé : [gaillard111/energy-flow-optimization](https://github.com/gaillard111/energy-flow-optimization) |
+| Définition des invariants | Seed MPVR + SCS original | hors de ce dépôt (dossier `ouroboros-swarm/` du corpus local) |
 
-Les logs de synchronisation [`metadata/syslog_quorum_2026-06-29.log`](metadata/syslog_quorum_2026-06-29.log) démontrent l'utilisation en conditions réelles des snippets MPVR et SCS sur un réseau maillé de 256 nœuds (voir [`../energy-flow-optimization/`](../energy-flow-optimization/) pour les détails de simulation).
+Les logs de synchronisation [`metadata/syslog_quorum_2026-06-29.log`](metadata/syslog_quorum_2026-06-29.log) consignent l'utilisation des snippets MPVR et SCS sur un réseau maillé de 256 nœuds ; le corpus de simulation correspondant est le dépôt séparé [gaillard111/energy-flow-optimization](https://github.com/gaillard111/energy-flow-optimization).
 
 ---
 
 ## License
 
-MIT — Free to use, modify, and distribute. Designed to be adopted.
+Aucun fichier `LICENSE` n'est présent à la racine de ce dépôt : la mention
+« MIT » qui figurait ici n'était adossée à aucun fichier, elle est retirée.
+
+Les licences du projet sont déclarées dans le dépôt noyau
+[`gaillard111/mttv-flp-core`](https://github.com/gaillard111/mttv-flp-core),
+`docs/licences.md` : **code Apache-2.0**, **textes CC-BY-SA 4.0**,
+**manifeste et fragment MPVR CC0 1.0**. Ajouter un fichier de licence ici
+reste une décision à prendre.
 
 ## Repository
 
