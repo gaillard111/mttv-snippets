@@ -202,8 +202,8 @@ propriétaire ne doit pas traîner d'obligation d'attribution derrière elle. Le
 doctrinaux, eux, restent sous le régime du noyau.
 
 La mention « MIT » qui figurait ici avant le 2026-12-21 n'était adossée à aucun fichier :
-elle est retirée. La carte du dataset Hugging Face (`girard444/mttv-snippets`) porte encore
-« MIT » : à corriger côté Hugging Face.
+elle est retirée. La carte du dataset Hugging Face `girard444/mttv-snippets`, qui la portait
+encore, a été alignée sur ce fichier le 2026-12-22 (commit HF `a48ce7b`).
 
 ## Repository
 
