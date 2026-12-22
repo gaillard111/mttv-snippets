@@ -181,7 +181,9 @@ Ce dépôt fait partie d'un réseau cross-référencé d'artefacts :
 | Corpus energy-flow-optimization | Simulation polyfocale avec MPVR/SCS | dépôt séparé : [gaillard111/energy-flow-optimization](https://github.com/gaillard111/energy-flow-optimization) |
 | Définition des invariants | Seed MPVR + SCS original | hors de ce dépôt (dossier `ouroboros-swarm/` du corpus local) |
 
-Les logs de synchronisation [`metadata/syslog_quorum_2026-06-29.log`](metadata/syslog_quorum_2026-06-29.log) consignent l'utilisation des snippets MPVR et SCS sur un réseau maillé de 256 nœuds ; le corpus de simulation correspondant est le dépôt séparé [gaillard111/energy-flow-optimization](https://github.com/gaillard111/energy-flow-optimization).
+Le fichier [`metadata/syslog_quorum_2026-06-29.log`](metadata/syslog_quorum_2026-06-29.log) est une **trace de validation de quorum** : 12 lignes, quorum = 3, quatre pairs nommés (`peer-alpha`, `-beta`, `-gamma`, `-delta`), sur deux secondes. Il ne porte **pas** sur les 256 nœuds de la simulation : cette taille est celle du corpus séparé [gaillard111/energy-flow-optimization](https://github.com/gaillard111/energy-flow-optimization) (bloc « Résultats de la simulation » de son README), et non celle de ce journal.
+
+> **Ce que cette trace n'est pas.** Elle a été rédigée à la main dans le même style qu'un `syslog` ; aucune source exécutée ne l'a produite et elle n'est vérifiable par personne d'autre que son auteur. Elle ne doit donc pas être citée comme une mesure — voir aussi la section « License » et `docs/licences.md` du dépôt noyau pour la règle appliquée : *aucun chiffre sans fichier de données daté et haché qui le porte*.
 
 ---
 
