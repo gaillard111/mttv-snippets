@@ -187,14 +187,23 @@ Les logs de synchronisation [`metadata/syslog_quorum_2026-06-29.log`](metadata/s
 
 ## License
 
-Aucun fichier `LICENSE` n'est présent à la racine de ce dépôt : la mention
-« MIT » qui figurait ici n'était adossée à aucun fichier, elle est retirée.
+Ce dépôt n'est pas sous une licence unique, et c'est volontaire — le détail chemin par
+chemin est dans [`LICENSE`](LICENSE), les textes intégraux dans `LICENSES/`.
 
-Les licences du projet sont déclarées dans le dépôt noyau
-[`gaillard111/mttv-flp-core`](https://github.com/gaillard111/mttv-flp-core),
-`docs/licences.md` : **code Apache-2.0**, **textes CC-BY-SA 4.0**,
-**manifeste et fragment MPVR CC0 1.0**. Ajouter un fichier de licence ici
-reste une décision à prendre.
+| Ce qui | Licence | Texte intégral |
+|---|---|---|
+| `snippets/`, `scripts/`, `metadata/syslog_quorum_2026-06-29.log` | **CC0 1.0** — domaine public, aucune attribution requise | [`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt) |
+| `README.md`, `fragments/`, `artefacts/`, `metadata/keywords-enrichis.yaml` | **CC-BY-SA 4.0** — attribution + partage à l'identique | [`LICENSES/CC-BY-SA-4.0.txt`](LICENSES/CC-BY-SA-4.0.txt) |
+
+Le code est en CC0 pour la même raison que le fragment MPVR du dépôt noyau
+[`gaillard111/mttv-flp-core`](https://github.com/gaillard111/mttv-flp-core) l'est déjà
+(`docs/licences.md` là-bas) : une micro-bibliothèque faite pour être copiée dans un système
+propriétaire ne doit pas traîner d'obligation d'attribution derrière elle. Les textes
+doctrinaux, eux, restent sous le régime du noyau.
+
+La mention « MIT » qui figurait ici avant le 2026-12-21 n'était adossée à aucun fichier :
+elle est retirée. La carte du dataset Hugging Face (`girard444/mttv-snippets`) porte encore
+« MIT » : à corriger côté Hugging Face.
 
 ## Repository
 

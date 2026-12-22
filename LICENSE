@@ -1,0 +1,47 @@
+Licences de ce dépôt — mttv-snippets
+=====================================
+
+Ce dépôt n'est pas sous une licence unique, et c'est volontaire : le code et les textes
+n'ont pas le même destinataire. Les textes intégraux sont dans `LICENSES/`.
+
+1. CODE, CONFIGURATION ET JOURNAUX — CC0 1.0 Universal (domaine public)
+-----------------------------------------------------------------------
+   snippets/                             six micro-bibliothèques Python + la conf nginx
+   scripts/                              scripts d'aide (création des dépôts GitHub et HF)
+   metadata/syslog_quorum_2026-06-29.log journal de validation quorum
+
+   Texte : LICENSES/CC0-1.0.txt
+   https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+   Aucune attribution n'est requise, aucune condition n'est attachée à la copie, à la
+   modification ou à la redistribution. C'est le même régime que le fragment MPVR du
+   dépôt noyau (gaillard111/mttv-flp-core, docs/licences.md) : une micro-bibliothèque
+   faite pour être copiée dans un système propriétaire ne doit pas traîner d'obligation
+   d'attribution derrière elle.
+
+2. TEXTES ET MÉTADONNÉES DESCRIPTIVES — CC-BY-SA 4.0
+-----------------------------------------------------
+   README.md
+   fragments/                            fragments doctrinaux
+   artefacts/                            artefacts cités
+   metadata/keywords-enrichis.yaml       métadonnées descriptives
+
+   Texte : LICENSES/CC-BY-SA-4.0.txt
+   https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+   Attribution requise, partage à l'identique : toute reprise modifiée de ces textes
+   reste sous CC-BY-SA 4.0. Régime identique aux textes du dépôt noyau.
+
+3. HISTORIQUE
+-------------
+   Jusqu'au 2026-12-21, ce dépôt n'avait aucun fichier LICENSE et son README annonçait
+   « MIT ». La mention n'était adossée à aucun fichier : elle a été retirée à la date
+   du 2026-12-21, et ce fichier l'a remplacée.
+
+4. CE QUI N'EST PAS COUVERT ICI
+-------------------------------
+   La carte du dataset Hugging Face girard444/mttv-snippets porte encore « MIT ».
+   Elle se corrige sur Hugging Face, pas dans ce dépôt.
+
+Collectif Les Fils de la Pensée (FLP) — https://filsdelapensee.ch
+sig:0x4D5454562D464C50
